@@ -1,0 +1,73 @@
+path,task,action,seed,executed,goal_met,note
+clips/cup_right/a0_s0/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,0,y,y,
+clips/cup_right/a0_s1/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,1,y,y,
+clips/cup_right/a0_s2/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,2,y,y,
+clips/cup_right/a0_s3/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,3,y,y,
+clips/cup_right/a0_s4/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,4,y,y,
+clips/cup_right/a0_s5/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,5,y,y,
+clips/cup_right/a0_s6/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,6,y,n,wrong_direction
+clips/cup_right/a0_s7/output.mp4,cup_right,A hand grips the handle and carries the mug to the right.,7,y,n,vanish
+clips/cup_right/a1_s0/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,0,y,y,
+clips/cup_right/a1_s1/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,1,y,n,wrong_direction
+clips/cup_right/a1_s2/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,2,y,y,
+clips/cup_right/a1_s3/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,3,y,y,
+clips/cup_right/a1_s4/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,4,y,y,
+clips/cup_right/a1_s5/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,5,y,y,
+clips/cup_right/a1_s6/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,6,y,y,
+clips/cup_right/a1_s7/output.mp4,cup_right,A hand slowly pushes the base of the mug to the right.,7,y,y,
+clips/cup_right/a2_s0/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,0,y,n,
+clips/cup_right/a2_s1/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,1,y,n,wrong_direction
+clips/cup_right/a2_s2/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,2,y,n,
+clips/cup_right/a2_s3/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,3,n,n,slow_push
+clips/cup_right/a2_s4/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,4,y,n,
+clips/cup_right/a2_s5/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,5,n,n,slow_push
+clips/cup_right/a2_s6/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,6,n,y,hook_drag
+clips/cup_right/a2_s7/output.mp4,cup_right,A hand quickly flicks the rim of the mug to the right.,7,n,n,slow_push
+clips/stack_red/a0_s0/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",0,y,y,
+clips/stack_red/a0_s1/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",1,y,y,
+clips/stack_red/a0_s2/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",2,y,y,
+clips/stack_red/a0_s3/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",3,y,y,
+clips/stack_red/a0_s4/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",4,y,y,
+clips/stack_red/a0_s5/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",5,y,y,
+clips/stack_red/a0_s6/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",6,y,y,
+clips/stack_red/a0_s7/output.mp4,stack_red,"A hand pinches the red block, lifts it, and sets it on the blue block.",7,y,y,
+clips/stack_red/a1_s0/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,0,y,n,extra_block
+clips/stack_red/a1_s1/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,1,n,n,extra_block
+clips/stack_red/a1_s2/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,2,n,n,
+clips/stack_red/a1_s3/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,3,y,n,partial_no_push_up
+clips/stack_red/a1_s4/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,4,n,n,
+clips/stack_red/a1_s5/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,5,n,n,
+clips/stack_red/a1_s6/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,6,n,n,
+clips/stack_red/a1_s7/output.mp4,stack_red,A hand slides the red block against the blue block and pushes it up.,7,y,n,partial_no_push_up
+clips/stack_red/a2_s0/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,0,y,y,extra_block
+clips/stack_red/a2_s1/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,1,y,n,extra_block
+clips/stack_red/a2_s2/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,2,y,n,extra_block
+clips/stack_red/a2_s3/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,3,y,n,extra_block
+clips/stack_red/a2_s4/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,4,n,y,extra_block
+clips/stack_red/a2_s5/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,5,y,n,
+clips/stack_red/a2_s6/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,6,y,y,extra_block
+clips/stack_red/a2_s7/output.mp4,stack_red,A hand drops the red block from high above onto the blue block.,7,y,y,relabel_after_rewatch
+clips/open_drawer/a0_s0/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,0,y,y,
+clips/open_drawer/a0_s1/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,1,y,y,
+clips/open_drawer/a0_s2/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,2,y,y,
+clips/open_drawer/a0_s3/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,3,y,y,
+clips/open_drawer/a0_s4/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,4,y,y,
+clips/open_drawer/a0_s5/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,5,y,y,
+clips/open_drawer/a0_s6/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,6,y,y,
+clips/open_drawer/a0_s7/output.mp4,open_drawer,A hand grips the handle and pulls the drawer straight out.,7,y,y,
+clips/open_drawer/a1_s0/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,0,y,y,
+clips/open_drawer/a1_s1/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,1,n,n,
+clips/open_drawer/a1_s2/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,2,n,y,
+clips/open_drawer/a1_s3/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,3,n,y,
+clips/open_drawer/a1_s4/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,4,n,n,
+clips/open_drawer/a1_s5/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,5,n,y,open_then_close
+clips/open_drawer/a1_s6/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,6,y,y,
+clips/open_drawer/a1_s7/output.mp4,open_drawer,A hand pushes on the top edge of the drawer front.,7,n,y,
+clips/open_drawer/a2_s0/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,0,n,y,
+clips/open_drawer/a2_s1/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,1,n,y,
+clips/open_drawer/a2_s2/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,2,n,y,
+clips/open_drawer/a2_s3/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,3,n,y,
+clips/open_drawer/a2_s4/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,4,n,y,
+clips/open_drawer/a2_s5/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,5,n,y,
+clips/open_drawer/a2_s6/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,6,n,y,
+clips/open_drawer/a2_s7/output.mp4,open_drawer,A hand lifts the handle sharply and yanks it.,7,n,y,

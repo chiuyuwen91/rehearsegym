@@ -6,3 +6,4 @@ rollouts.db
 report.html
 clips/**/last_frame.png
 .DS_Store
+*.egg-info/

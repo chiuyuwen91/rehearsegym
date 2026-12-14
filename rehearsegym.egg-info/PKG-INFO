@@ -1,9 +1,0 @@
-Metadata-Version: 2.4
-Name: rehearsegym
-Version: 0.1.0
-Summary: Check whether a world model video did the requested action, not only reached the goal
-Requires-Python: >=3.9
-Requires-Dist: boto3>=1.35
-Requires-Dist: opencv-python
-Requires-Dist: numpy
-Requires-Dist: gymnasium

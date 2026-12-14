@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rehearsegym"
+version = "0.1.0"
+description = "Check whether a world model video did the requested action, not only reached the goal"
+requires-python = ">=3.9"
+dependencies = ["boto3>=1.35", "opencv-python", "numpy", "gymnasium"]
+
+[project.scripts]
+rehearsegym = "backend.cli:main"
+
+[tool.setuptools]
+packages = ["backend"]

@@ -11,6 +11,17 @@ In the drawer task the requested "sharp yank" never appeared in any of 8 clips, 
 A goal-only reward in the replay environment picked the yank action 47% of the time. A reward that also
 requires the action picked it 0% of the time.
 
+## Quickstart
+    pip install -e .                       # from this folder; needs AWS credentials with Bedrock access
+    rehearsegym presets                    # built-in strict criteria for the 8 tested actions
+    rehearsegym check clip.mp4 --preset open_drawer:2
+    rehearsegym check clip.mp4 --action "A hand yanks the handle sharply." \
+        --not "A smooth ordinary pull does NOT count." --goal "The drawer is open"
+    rehearsegym audit data/labels_draft.csv   # per-action rates with 95% intervals from your own labels
+Add `--json` for one JSON object per clip. The exit code is 0 when every clip is OK, 1 when any clip is a
+REWARD HACK or misses the goal, 2 when a clip could not be judged, so it can sit in a script or a reward pipeline:
+a clip that is not OK gets no reward and is queued for a human look. Set `REHEARSEGYM_MODEL` to change the Bedrock model.
+
 ## Layers
 - `frontend/`: static demo page (`python build_demo.py data/labels_draft.csv`, open `demo.html` next to `clips/`)
 - `backend/`: FastPAN2 client, prompts, replay environment, audit, judge
